@@ -2,7 +2,6 @@
 - The Internet Bulletin Board System (IBBS) is a feature-rich digital platform designed to facilitate seamless communication and information sharing. It blends traditional bulletin board concepts with modern web-based technology to create a secure, user-friendly, and AI-enhanced environment for managing and disseminating information.
 - Visit: 
   - [Internet Bulletin Board Home](https://orange-island-0e4eaa800.6.azurestaticapps.net)
-  - [Internet Bulletin About Us](https://orange-island-0e4eaa800.6.azurestaticapps.net/aboutus)
 
 ## Key Features
 ### User Management
